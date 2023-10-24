@@ -53,3 +53,4 @@ Thumbs.db
 /pubspec.lock
 /build/
 /coverage/
+/.dart_tool/
