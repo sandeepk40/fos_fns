@@ -36,5 +36,6 @@ enum NotificationCentreKey {
   addressProofNameReset,
   residenceOwnership,
   customerSegmentValueOnChange,
-  subSegment
+  subSegment,
+  tokenExpiry
 }
