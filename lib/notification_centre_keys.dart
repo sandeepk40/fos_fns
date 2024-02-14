@@ -1,6 +1,5 @@
 enum NotificationCentreKey {
   refreshLeads,
-  grossFinanceUpdate,
   isValidSalesman,
   updateAge,
   workingSpan,
