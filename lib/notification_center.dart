@@ -13,12 +13,16 @@ class NotificationCenter {
 
   NotificationCenter.internal();
 
-  void subscribe(String notificationId, Function callback) {
+  void subscribe(String notificationId, Function callback, {dynamic data}) {
     if (!_observers.containsKey(notificationId)) {
       _observers[notificationId] = [];
     }
     if (_cache.containsKey(notificationId)) {
-      callback(_cache[notificationId]);
+      if (data != null) {
+        callback(data);
+      } else {
+        callback(_cache[notificationId]);
+      }
     }
     _observers[notificationId]?.add(callback);
   }
